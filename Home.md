@@ -1,3 +1,3 @@
-Welcome to the xcomponent-dev-center wiki!
+Welcome to the XComponent Dev Center wiki!
 
-* Contribute to the XComponent Dev Center
+You will find information on how to contribute to this project.
